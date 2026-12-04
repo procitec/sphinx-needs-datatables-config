@@ -1,5 +1,9 @@
 # sphinx-needs-datatables-config
 
+**THIS EXTENSION ONLY WORKS FOR SPHINX-NEEDS<9**
+**SPHINX-NEEDS removed datatables and added an own implementation**
+
+
 Small Sphinx extension that implements the basic idea proposed in
 [Sphinx-Needs issue #408](https://github.com/useblocks/sphinx-needs/issues/408):
 named DataTables configurations that can be selected per table.
